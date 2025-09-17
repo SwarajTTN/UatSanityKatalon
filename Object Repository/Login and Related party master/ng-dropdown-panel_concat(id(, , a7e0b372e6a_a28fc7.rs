@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>ng-dropdown-panel_concat(id(, , a7e0b372e6a_a28fc7</name>
+   <tag></tag>
+   <elementGuidId>59078f3d-aeaf-45d7-b7d4-b680fa7b5033</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//ng-dropdown-panel</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#a7e0b372e6a6</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Options list&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>ng-dropdown-panel</value>
+      <webElementGuid>2a7983fd-7e7d-47a0-84be-578a196841c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>listbox</value>
+      <webElementGuid>69e415a2-fe9d-4aa5-a9ac-a9fb00789961</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Options list</value>
+      <webElementGuid>b8b3047f-8cf8-4888-a452-e8b328a4cdbf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ng-dropdown-panel ng-star-inserted ng-select-bottom</value>
+      <webElementGuid>7a51e295-f702-45f2-a571-815f7d6929c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>a7e0b372e6a6</value>
+      <webElementGuid>17667865-d79a-46aa-bd6f-2d02b763f082</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> ABCDP1234K</value>
+      <webElementGuid>7d66bb49-7eb2-418d-8db8-ead305c3b85e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;a7e0b372e6a6&quot;)</value>
+      <webElementGuid>9a1b4bd5-ebdc-45b1-8393-4fe22997b4f8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel[@id='a7e0b372e6a6']</value>
+      <webElementGuid>4ca1eb23-efc2-426e-93dc-ce490bd2694d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='`'])[1]/following::ng-dropdown-panel[1]</value>
+      <webElementGuid>0814ce7e-b665-43ef-a438-334876b7ec02</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel</value>
+      <webElementGuid>579bfe61-e9d0-4c99-a085-ea89c74012bf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel[@id = 'a7e0b372e6a6' and (text() = ' ABCDP1234K' or . = ' ABCDP1234K')]</value>
+      <webElementGuid>2db56d7f-3d8c-46ec-9d1c-4c6bbc25618f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

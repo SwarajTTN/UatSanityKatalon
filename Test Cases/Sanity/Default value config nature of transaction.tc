@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Default value config nature of transaction</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>15faf79c-49eb-4a59-9f64-ef763a1fe9a3</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Upload Related Party Master</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>22c48f42-de00-4357-bce8-565f638e3a9d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>24d96b8e-bb6a-4447-99ee-d63650e87088</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'/home/swaraj-kalwar/Documents/Uplaod files/Related Party Master Upload(pwc template)(2).xls'</defaultValue>
+      <description></description>
+      <id>24d96b8e-bb6a-4447-99ee-d63650e87088</id>
+      <masked>false</masked>
+      <name>GenericFile</name>
+   </variable>
+</TestCaseEntity>

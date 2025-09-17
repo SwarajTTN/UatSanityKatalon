@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_LogiTech_ng-star-inserted</name>
+   <tag></tag>
+   <elementGuidId>3bcfcb98-87e4-4520-bcf6-95547a6bef21</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//mat-tab-body[@id='mat-tab-content-0-4']/div/app-tp-rpt-ac-approval/div[2]/div[2]/app-sh-data-table/div/table/tbody/tr/td[5]/span/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>td.mat-mdc-cell.mdc-data-table__cell.cdk-cell.cell.cdk-column-relatedPartyUniqueIdentifiers.mat-column-relatedPartyUniqueIdentifiers.left_alignment.ng-star-inserted > span.mat-mdc-tooltip-trigger.ellipseText.ng-star-inserted > span.ng-star-inserted</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;LOGIT1234I&quot;i >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>52a9f91a-c2ba-4497-b3cb-70f2003375f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ng-star-inserted</value>
+      <webElementGuid>faf27dc7-747b-4d7c-b455-901facaf5895</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> LOGIT1234I </value>
+      <webElementGuid>39a4165c-3a65-4a39-b42f-2a337e86880c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;mat-tab-content-0-4&quot;)/div[@class=&quot;mat-mdc-tab-body-content ng-tns-c1615493245-44 ng-trigger ng-trigger-translateTab&quot;]/app-tp-rpt-ac-approval[@class=&quot;ng-star-inserted&quot;]/div[@class=&quot;container pl-0 pr-0&quot;]/div[@class=&quot;padding15&quot;]/app-sh-data-table[@class=&quot;customer-master&quot;]/div[@class=&quot;data-table-wrapper overflowVisible&quot;]/table[@class=&quot;mat-mdc-table mdc-data-table__table cdk-table mat-sort table sh-data-table ng-star-inserted&quot;]/tbody[@class=&quot;mdc-data-table__content ng-star-inserted&quot;]/tr[@class=&quot;mat-mdc-row mdc-data-table__row cdk-row ng-star-inserted&quot;]/td[@class=&quot;mat-mdc-cell mdc-data-table__cell cdk-cell cell cdk-column-relatedPartyUniqueIdentifiers mat-column-relatedPartyUniqueIdentifiers left_alignment ng-star-inserted&quot;]/span[@class=&quot;mat-mdc-tooltip-trigger ellipseText ng-star-inserted&quot;]/span[@class=&quot;ng-star-inserted&quot;]</value>
+      <webElementGuid>7d70118a-1aee-4236-b020-5772a009e2b9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//mat-tab-body[@id='mat-tab-content-0-4']/div/app-tp-rpt-ac-approval/div[2]/div[2]/app-sh-data-table/div/table/tbody/tr/td[5]/span/span</value>
+      <webElementGuid>5df1c1e4-6b20-4484-a9ad-fc6dcf7b14a8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='LogiTech'])[1]/following::span[2]</value>
+      <webElementGuid>43f1b475-d5ab-41ae-8baf-531cb89ff443</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Action'])[1]/following::span[8]</value>
+      <webElementGuid>44e2c1e9-e081-4a1d-8141-7d1801b4a733</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SEBI - LODR'])[1]/preceding::span[3]</value>
+      <webElementGuid>bbb1ad8f-fc11-46ec-b8a6-9c3effa62d87</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='testing'])[1]/preceding::span[5]</value>
+      <webElementGuid>055636d7-d5fb-4a2e-97ba-3ea2f21ab032</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='LOGIT1234I']/parent::*</value>
+      <webElementGuid>19d80773-697d-4de4-9b32-6dfd7dc394c9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[5]/span/span</value>
+      <webElementGuid>2fac0b2f-df3c-4899-abce-2aa91d60e2ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' LOGIT1234I ' or . = ' LOGIT1234I ')]</value>
+      <webElementGuid>26150eb0-2d8a-4c7f-83cf-2f5b7e964f1c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

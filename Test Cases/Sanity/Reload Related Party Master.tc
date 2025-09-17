@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Reload Related Party Master</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7977ed39-db49-4193-8327-ceb020dc667b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>07239fbb-404c-4b9a-9e31-d40a035e902b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'/home/swaraj-kalwar/Documents/Uplaod files/RelatedPartyMaster(6).xlsx'</defaultValue>
+      <description></description>
+      <id>07239fbb-404c-4b9a-9e31-d40a035e902b</id>
+      <masked>false</masked>
+      <name>ReloadFile</name>
+   </variable>
+</TestCaseEntity>

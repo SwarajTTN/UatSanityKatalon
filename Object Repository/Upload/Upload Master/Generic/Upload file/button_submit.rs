@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_submit</name>
+   <tag></tag>
+   <elementGuidId>f3581ae8-f624-428a-9c33-6b5bae5fd59f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='submit'])[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.col > app-button > button[type=&quot;submit&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Upload Files&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>61b70fec-21f8-4bbf-bb9a-77296e4aefad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>0bde54c5-a075-4f24-827e-b67ac294d91b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Upload Files  </value>
+      <webElementGuid>4acbb757-86df-471b-9cc2-68b6fbb672ef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/app-root[1]/main[@class=&quot;main-content menu-closed&quot;]/app-upload-data[@class=&quot;ng-star-inserted&quot;]/div[@class=&quot;container&quot;]/app-upload-form[@class=&quot;full_screen_Hide filter-box-container&quot;]/div[@class=&quot;row mb-3 white_background ng-touched ng-dirty ng-valid&quot;]/div[@class=&quot;col uploadFilter&quot;]/div[@class=&quot;form-container ng-star-inserted&quot;]/div[@class=&quot;row select-files-row filter-form&quot;]/div[@class=&quot;filter_button&quot;]/div[@class=&quot;col&quot;]/app-button[1]/button[1]</value>
+      <webElementGuid>d97e0615-6db3-4b35-8fbe-38961bec1829</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='submit'])[2]</value>
+      <webElementGuid>698b93a3-e94e-41dd-8be8-d273b748436e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Related Party Master'])[1]/following::button[1]</value>
+      <webElementGuid>595d2532-4f1d-4bcf-bded-a0ab84317c75</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Data Type'])[1]/following::button[1]</value>
+      <webElementGuid>4feed64e-69e0-4a87-a49e-7fda79eaa1ff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Status of Uploaded Data'])[1]/preceding::button[1]</value>
+      <webElementGuid>9490c924-640a-46fb-bd37-147f143e231e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='search'])[1]/preceding::button[5]</value>
+      <webElementGuid>4d8f5678-4dd5-479f-b85a-61a5a2e266f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Upload Files']/parent::*</value>
+      <webElementGuid>b999bc6a-0eeb-4d36-994a-401c0b00ec80</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/app-button/button</value>
+      <webElementGuid>4be1c3cd-ef16-4d57-a078-919b0487715e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and (text() = ' Upload Files  ' or . = ' Upload Files  ')]</value>
+      <webElementGuid>afc48260-2d43-4169-9f6a-fe29b4fda6e5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

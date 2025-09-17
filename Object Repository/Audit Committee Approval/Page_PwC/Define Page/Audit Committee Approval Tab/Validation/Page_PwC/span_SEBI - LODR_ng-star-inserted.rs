@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_SEBI - LODR_ng-star-inserted</name>
+   <tag></tag>
+   <elementGuidId>f6545645-52e9-440c-9e2a-e187c036410a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//mat-tab-body[@id='mat-tab-content-0-4']/div/app-tp-rpt-ac-approval/div[2]/div[2]/app-sh-data-table/div/table/tbody/tr/td[8]/span/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>td.mat-mdc-cell.mdc-data-table__cell.cdk-cell.cell.cdk-column-transactionNature.mat-column-transactionNature.left_alignment.ng-star-inserted > span.mat-mdc-tooltip-trigger.ellipseText.ng-star-inserted > span.ng-star-inserted</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;testing&quot;i >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>e804077b-617d-4ebe-ab82-2267fa7e546f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ng-star-inserted</value>
+      <webElementGuid>3f3f8aad-e32f-4ec9-94d1-3997ce038a16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> testing </value>
+      <webElementGuid>10c697bf-e419-4776-8394-1768e3d3af33</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;mat-tab-content-0-4&quot;)/div[@class=&quot;mat-mdc-tab-body-content ng-tns-c1615493245-44 ng-trigger ng-trigger-translateTab&quot;]/app-tp-rpt-ac-approval[@class=&quot;ng-star-inserted&quot;]/div[@class=&quot;container pl-0 pr-0&quot;]/div[@class=&quot;padding15&quot;]/app-sh-data-table[@class=&quot;customer-master&quot;]/div[@class=&quot;data-table-wrapper overflowVisible&quot;]/table[@class=&quot;mat-mdc-table mdc-data-table__table cdk-table mat-sort table sh-data-table ng-star-inserted&quot;]/tbody[@class=&quot;mdc-data-table__content ng-star-inserted&quot;]/tr[@class=&quot;mat-mdc-row mdc-data-table__row cdk-row ng-star-inserted&quot;]/td[@class=&quot;mat-mdc-cell mdc-data-table__cell cdk-cell cell cdk-column-transactionNature mat-column-transactionNature left_alignment ng-star-inserted&quot;]/span[@class=&quot;mat-mdc-tooltip-trigger ellipseText ng-star-inserted&quot;]/span[@class=&quot;ng-star-inserted&quot;]</value>
+      <webElementGuid>431b5c43-d962-4ae9-8a94-62f4bd50cea6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//mat-tab-body[@id='mat-tab-content-0-4']/div/app-tp-rpt-ac-approval/div[2]/div[2]/app-sh-data-table/div/table/tbody/tr/td[8]/span/span</value>
+      <webElementGuid>96825cde-603d-4527-8878-2b45f789a1de</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SEBI - LODR'])[1]/following::span[2]</value>
+      <webElementGuid>a9057d85-92ae-474a-bf1e-2e5fdc5eb59a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='LOGIT1234I'])[1]/following::span[6]</value>
+      <webElementGuid>ba3f7a27-112f-4296-97b5-77c2009e910d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='testing'])[2]/preceding::span[2]</value>
+      <webElementGuid>54a5d28d-aab1-4b8f-a869-a9f0b3a0df8f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='su1'])[1]/preceding::span[9]</value>
+      <webElementGuid>22979d83-426f-4851-b5a5-d6d64e4aa0ae</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='testing']/parent::*</value>
+      <webElementGuid>e945aac5-d706-49ff-8bc2-7270d9ae3363</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[8]/span/span</value>
+      <webElementGuid>26ad15c4-6d80-42dd-a8c3-96ff55ec9858</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' testing ' or . = ' testing ')]</value>
+      <webElementGuid>da408721-7176-4cd5-a943-b7c82f9f8e3f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

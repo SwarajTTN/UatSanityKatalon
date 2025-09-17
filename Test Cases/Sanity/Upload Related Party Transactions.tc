@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Upload Related Party Transactions</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fd920b55-c407-4511-8d95-9ccf0c24f49b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d54e7f95-e4d6-4c2e-a40e-37c570dc473e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'/home/swaraj-kalwar/Documents/Uplaod files/Related Party Transaction.xlsx'</defaultValue>
+      <description></description>
+      <id>d54e7f95-e4d6-4c2e-a40e-37c570dc473e</id>
+      <masked>false</masked>
+      <name>GenericTransactional</name>
+   </variable>
+</TestCaseEntity>

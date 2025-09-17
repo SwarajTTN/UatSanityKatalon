@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Domestic_ng-star-inserted</name>
+   <tag></tag>
+   <elementGuidId>67f1ded2-7039-4531-88e0-52f8500dc1aa</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//mat-tab-body[@id='mat-tab-content-0-0']/div/app-tp-related-party-master/div/div[2]/app-sh-data-table/div/table/tbody/tr/td[8]/span/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>td.mat-mdc-cell.mdc-data-table__cell.cdk-cell.cell.cdk-column-relatedPartyName.mat-column-relatedPartyName.ng-star-inserted > span.mat-mdc-tooltip-trigger.ellipseText.ng-star-inserted > span.ng-star-inserted</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;LogiTech&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>404a138d-d902-4add-be84-3009f4850fcd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ng-star-inserted</value>
+      <webElementGuid>ecba8146-8a07-4a47-86af-86455e15e819</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> LogiTech </value>
+      <webElementGuid>d3a1a63c-6bf1-4f21-b127-d72ca73e9237</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;mat-tab-content-0-0&quot;)/div[@class=&quot;mat-mdc-tab-body-content ng-tns-c1615493245-40 ng-trigger ng-trigger-translateTab&quot;]/app-tp-related-party-master[@class=&quot;ng-star-inserted&quot;]/div[@class=&quot;container&quot;]/div[2]/app-sh-data-table[1]/div[@class=&quot;data-table-wrapper overflowVisible&quot;]/table[@class=&quot;mat-mdc-table mdc-data-table__table cdk-table mat-sort table sh-data-table ng-star-inserted&quot;]/tbody[@class=&quot;mdc-data-table__content ng-star-inserted&quot;]/tr[@class=&quot;mat-mdc-row mdc-data-table__row cdk-row ng-star-inserted&quot;]/td[@class=&quot;mat-mdc-cell mdc-data-table__cell cdk-cell cell cdk-column-relatedPartyName mat-column-relatedPartyName ng-star-inserted&quot;]/span[@class=&quot;mat-mdc-tooltip-trigger ellipseText ng-star-inserted&quot;]/span[@class=&quot;ng-star-inserted&quot;]</value>
+      <webElementGuid>e9b78bd7-5fbc-4a2d-bb21-bbcab6db0eff</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//mat-tab-body[@id='mat-tab-content-0-0']/div/app-tp-related-party-master/div/div[2]/app-sh-data-table/div/table/tbody/tr/td[8]/span/span</value>
+      <webElementGuid>daaab8b8-e5d0-45ca-8519-a1a2dbb2228b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Domestic'])[1]/following::span[4]</value>
+      <webElementGuid>b6370c17-c5ad-4b05-8030-29e7a241134d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ABCDP1234K'])[1]/following::span[4]</value>
+      <webElementGuid>2bbb13a9-1154-4ce7-a683-59204644d36b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='LOGIT1234I'])[1]/preceding::span[1]</value>
+      <webElementGuid>0ad57849-f146-4996-a2cb-7a6a7e035797</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unlisted'])[1]/preceding::span[3]</value>
+      <webElementGuid>e94b4d17-10f4-41e1-899a-c140d5009e2b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='LogiTech']/parent::*</value>
+      <webElementGuid>f21c08a3-d0a0-48c9-ab82-e7c79d81f1bc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[8]/span/span</value>
+      <webElementGuid>d842fc60-42cc-4f2f-acd6-81584431cfbe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' LogiTech ' or . = ' LogiTech ')]</value>
+      <webElementGuid>3ddef514-7977-4242-945f-5f9bb60e0139</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

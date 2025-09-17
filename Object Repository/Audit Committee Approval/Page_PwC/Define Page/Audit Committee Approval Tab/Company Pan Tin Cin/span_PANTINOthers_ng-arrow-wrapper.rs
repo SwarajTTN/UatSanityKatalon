@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_PANTINOthers_ng-arrow-wrapper</name>
+   <tag></tag>
+   <elementGuidId>ac057650-2872-4744-8d4a-3ab1c174e74d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='cdk-accordion-child-1']/div/div/div/div[2]/app-filter-data-select/span/ng-select/div/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>ng-select.mat-mdc-tooltip-trigger.selectAll.selectSingle.company-filter.ng-select-searchable.ng-select.ng-select-single.ng-pristine.ng-invalid.ng-star-inserted.ng-touched.ng-select-focused.ng-select-opened.ng-select-bottom > div.ng-select-container > span.ng-arrow-wrapper</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>ng-select >> internal:has-text=&quot;PAN/TIN/OthersABCDP1234K&quot;i >> span >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>e22736f2-b728-40b5-9e77-97193b7742a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ng-arrow-wrapper</value>
+      <webElementGuid>d5ba85d7-9d0f-44d6-8c1e-b07ca121f01d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;cdk-accordion-child-1&quot;)/div[@class=&quot;mat-expansion-panel-body ng-tns-c857250080-34&quot;]/div[@class=&quot;row form-row filter-form ng-invalid ng-star-inserted ng-touched ng-dirty&quot;]/div[@class=&quot;filter_inputs col-10&quot;]/div[@class=&quot;col ng-star-inserted&quot;]/app-filter-data-select[1]/span[@class=&quot;filterSelect ng-invalid ng-touched ng-dirty&quot;]/ng-select[@class=&quot;mat-mdc-tooltip-trigger selectAll selectSingle company-filter ng-select-searchable ng-select ng-select-single ng-pristine ng-invalid ng-star-inserted ng-touched ng-select-focused ng-select-opened ng-select-bottom&quot;]/div[@class=&quot;ng-select-container&quot;]/span[@class=&quot;ng-arrow-wrapper&quot;]</value>
+      <webElementGuid>983b8da4-f75f-4564-a58b-0027cf4186fe</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='cdk-accordion-child-1']/div/div/div/div[2]/app-filter-data-select/span/ng-select/div/span</value>
+      <webElementGuid>d788601c-0040-42f0-ad35-34e1d47034d8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PAN/TIN/Others'])[1]/following::span[1]</value>
+      <webElementGuid>e6bd4f5e-1d3e-46ac-956b-162612fc97e9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='sanitySuite'])[1]/following::span[4]</value>
+      <webElementGuid>9346caeb-2f79-44ab-88a1-5a2fb97649a4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ABCDP1234K'])[1]/preceding::span[2]</value>
+      <webElementGuid>fea4bd55-1139-415c-9120-0c72f784b1d6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Period'])[1]/preceding::span[3]</value>
+      <webElementGuid>ee98db48-90d9-4a53-9745-b860f23f9d14</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/app-filter-data-select/span/ng-select/div/span</value>
+      <webElementGuid>7598c330-2109-46e4-885d-7b42a5ed9127</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

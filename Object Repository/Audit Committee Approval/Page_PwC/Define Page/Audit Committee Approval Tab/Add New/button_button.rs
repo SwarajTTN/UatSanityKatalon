@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_button</name>
+   <tag></tag>
+   <elementGuidId>00cc0716-63ec-4d2f-ba97-8ea0db5b60fe</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>app-button.mat-mdc-tooltip-trigger > button[type=&quot;button&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Add New&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>720ba5c1-6d6a-4c36-b918-928f747d630e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2294f5ae-0276-4518-89c8-34367ef66c05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Add New  </value>
+      <webElementGuid>e4e4ccec-c24c-46e6-9395-1e841a6526c6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;mat-tab-content-0-4&quot;)/div[@class=&quot;mat-mdc-tab-body-content ng-tns-c1615493245-44 ng-trigger ng-trigger-translateTab&quot;]/app-tp-rpt-ac-approval[@class=&quot;ng-star-inserted&quot;]/div[@class=&quot;container pl-0 pr-0&quot;]/div[@class=&quot;heading_container justify-between&quot;]/div[@class=&quot;right-header&quot;]/div[@class=&quot;summary-button-row push buttons_section&quot;]/app-button[@class=&quot;mat-mdc-tooltip-trigger&quot;]/button[1]</value>
+      <webElementGuid>d088e60f-8357-4b7e-9532-8f792ea8a4c3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[2]</value>
+      <webElementGuid>90cb0dbe-d1b6-4ca8-9568-58cf9aa50b01</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//mat-tab-body[@id='mat-tab-content-0-4']/div/app-tp-rpt-ac-approval/div[2]/div/div[2]/div/app-button/button</value>
+      <webElementGuid>03bb3fc3-3d5a-4160-bc6b-09eea164c060</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Audit Committee Approval'])[2]/following::button[5]</value>
+      <webElementGuid>be9c7c4b-0a13-43b0-94ad-e074c109eced</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Apply'])[1]/following::button[5]</value>
+      <webElementGuid>fc10f281-3224-40e5-8811-c8b8aa1fe408</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No Data Available!'])[1]/preceding::button[1]</value>
+      <webElementGuid>4dcbdba4-e2f5-40b0-83bf-4ddf78a16740</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Add New']/parent::*</value>
+      <webElementGuid>23b66227-5291-48d7-a0b7-5c707772d5b0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/app-button/button</value>
+      <webElementGuid>bcf48f4f-591f-4909-9244-a4863fbdbe9c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = ' Add New  ' or . = ' Add New  ')]</value>
+      <webElementGuid>06acd599-462b-4ae7-9191-72947e44c7ce</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>ng-dropdown-panel_Remarks on approval by audit committee_a4eb7cafd6af</name>
+   <tag></tag>
+   <elementGuidId>16f63fca-4287-446a-b552-5bbf6d321b77</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Remarks on approval by audit committee'])[2]/following::ng-dropdown-panel[1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#a4eb7cafd6af</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Options list&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>ng-dropdown-panel</value>
+      <webElementGuid>4996d4ae-73fa-4219-b018-21d23c095ca0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>listbox</value>
+      <webElementGuid>3b4e2cdf-2848-4ee2-8a6b-06cee7d1007d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Options list</value>
+      <webElementGuid>0b946816-af44-4c3c-bfdd-e3115527a9e5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ng-dropdown-panel ng-star-inserted ng-select-bottom</value>
+      <webElementGuid>6e14cabd-42ff-4b1c-8d17-0abbf82e45bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>a4eb7cafd6af</value>
+      <webElementGuid>aa7ddb76-16ae-448c-9b4f-47c08d0267a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> LOGIT1234I</value>
+      <webElementGuid>08666aee-7e4b-4626-bef6-c105dc22da63</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;a4eb7cafd6af&quot;)</value>
+      <webElementGuid>1e8dda4d-a746-4191-993d-97538a164c15</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel[@id='a4eb7cafd6af']</value>
+      <webElementGuid>c6fa82fd-4c95-4bed-b7b7-215a64f2effd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Remarks on approval by audit committee'])[2]/following::ng-dropdown-panel[1]</value>
+      <webElementGuid>0a1d48b1-8d63-458c-aadb-584800a6e730</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cancel'])[2]/following::ng-dropdown-panel[1]</value>
+      <webElementGuid>128e64b6-79c2-4d66-a834-ebb57ef52050</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel</value>
+      <webElementGuid>151deeb2-3211-4091-89fd-177b3f7ba640</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel[@id = 'a4eb7cafd6af' and (text() = ' LOGIT1234I' or . = ' LOGIT1234I')]</value>
+      <webElementGuid>dcd63141-3547-492a-a072-4ae56d2abbc2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
