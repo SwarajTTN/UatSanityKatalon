@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Passed  Total transactions - Failed transactions(0.00)_secondary_button</name>
+   <tag></tag>
+   <elementGuidId>73f10fba-778f-4652-bd33-2992ec39e44b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='submit'])[4]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>app-button.mat-mdc-tooltip-trigger.save_btn.ng-star-inserted > button.secondary_button</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Save&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>ea27d84f-5255-46d9-8075-c357e6bd4554</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>863296fd-84b2-4ee9-9907-4c774063459c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>secondary_button</value>
+      <webElementGuid>e4f507e8-c0c0-4593-894f-2095eae37e1b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>  Save </value>
+      <webElementGuid>c76dc8fd-9543-45e8-b97d-580578ed5e75</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/app-root[1]/main[@class=&quot;main-content menu-closed&quot;]/app-validate-data[@class=&quot;ng-star-inserted&quot;]/div[@class=&quot;col-md-12 padding10 ng-star-inserted&quot;]/div[@class=&quot;dt-selection-list&quot;]/div[@class=&quot;heading_container&quot;]/div[@class=&quot;search icon_alignment push&quot;]/div[@class=&quot;buttons_section show&quot;]/app-button[@class=&quot;mat-mdc-tooltip-trigger save_btn ng-star-inserted&quot;]/button[@class=&quot;secondary_button&quot;]</value>
+      <webElementGuid>73bc5880-2817-418b-a548-fe2e0a302c4f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='submit'])[4]</value>
+      <webElementGuid>ca0eebb8-d93d-474b-a8e3-0102d5ebac63</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Passed = Total transactions - Failed transactions(0.00%)'])[1]/following::button[8]</value>
+      <webElementGuid>72d618c6-9f2e-42dc-a4c3-0be3cf2d9103</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Failed = Unprocessed transactions + Exceptions transactions (100.00%)'])[1]/following::button[8]</value>
+      <webElementGuid>6a810b96-d0e4-4dba-89f9-e896059cc78c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unprocessed'])[1]/preceding::button[1]</value>
+      <webElementGuid>16a16dec-2cbc-47e1-b9c0-02b5883e05ff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(196)'])[1]/preceding::button[1]</value>
+      <webElementGuid>88a0a74b-90bd-4db0-a8a7-ed77d37059e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Save']/parent::*</value>
+      <webElementGuid>12d0b2ed-0b63-4546-961c-cd0eb497eef8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/app-button/button</value>
+      <webElementGuid>1bd25613-dd1d-47f4-96f7-00d1c62b07fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and (text() = '  Save ' or . = '  Save ')]</value>
+      <webElementGuid>1b67459f-9afa-4c68-9af9-eabc71d95cf2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

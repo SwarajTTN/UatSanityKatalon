@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC Approval Master upload</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a882e411-2ed2-4094-849f-f21a8e0e44d3</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>027624a8-5aef-41e8-a14a-55d8c8aeb38c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'/home/swaraj-kalwar/Documents/ac approval/AC Approval 11(1).xlsx'</defaultValue>
+      <description></description>
+      <id>027624a8-5aef-41e8-a14a-55d8c8aeb38c</id>
+      <masked>false</masked>
+      <name>AC</name>
+   </variable>
+</TestCaseEntity>

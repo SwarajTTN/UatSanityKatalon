@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_(13)_mat-mdc-checkbox-touch-target</name>
+   <tag></tag>
+   <elementGuidId>4e5668b0-0110-4be9-87dd-1863f6a221b6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//mat-checkbox[@id='mat-mdc-checkbox-518']/div/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.mat-mdc-checkbox-touch-target</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.mat-mdc-checkbox-touch-target >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>0e9b6ee1-5ba1-4be2-8b1f-d997bf200c1f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mat-mdc-checkbox-touch-target</value>
+      <webElementGuid>f1ecd619-84ce-4f38-8fe9-ce2aa87c607f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;mat-mdc-checkbox-518&quot;)/div[@class=&quot;mdc-form-field mat-internal-form-field&quot;]/div[@class=&quot;mdc-checkbox&quot;]/div[@class=&quot;mat-mdc-checkbox-touch-target&quot;]</value>
+      <webElementGuid>abb033c2-1af7-4949-a588-3cd0767c3dce</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//mat-checkbox[@id='mat-mdc-checkbox-518']/div/div/div</value>
+      <webElementGuid>25ff876e-1686-411b-9fd0-cf0f043b2d7a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//mat-checkbox/div/div/div</value>
+      <webElementGuid>45d47cf7-60ad-4084-8207-6137da442b2f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

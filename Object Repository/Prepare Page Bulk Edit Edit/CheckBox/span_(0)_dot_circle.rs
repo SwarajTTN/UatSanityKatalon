@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_(0)_dot_circle</name>
+   <tag></tag>
+   <elementGuidId>3389a3f7-a882-4b36-925d-df030a66095c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='mat-button-toggle-16-button']/span/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#mat-button-toggle-16-button > span.mat-button-toggle-label-content > span.dot_circle</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=radio[name=&quot;Excluded (0)&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>5e37070b-6709-49a9-b313-d94e30030f39</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dot_circle</value>
+      <webElementGuid>18218f64-0613-4b3d-a61a-ea3a983627f2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;mat-button-toggle-16-button&quot;)/span[@class=&quot;mat-button-toggle-label-content&quot;]/span[@class=&quot;dot_circle&quot;]</value>
+      <webElementGuid>6d484b0c-2ebb-446a-a43c-8be0a59db0fe</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//button[@id='mat-button-toggle-16-button']/span/span</value>
+      <webElementGuid>8da6114c-aac6-4144-a870-f5a4f0f21acd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(0)'])[4]/following::span[4]</value>
+      <webElementGuid>870eeb5a-498c-47e7-a9b0-6ce7b75bee0b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Exceptions'])[1]/following::span[5]</value>
+      <webElementGuid>9f36ffe3-aad5-4477-b77d-c0ecfc870ed0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Excluded'])[1]/preceding::span[2]</value>
+      <webElementGuid>6455eed3-1c53-49c0-9b60-765cba9c35a1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(0)'])[5]/preceding::span[3]</value>
+      <webElementGuid>069604e0-950b-4cd1-90f9-602e4ba1ef59</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//mat-button-toggle[4]/button/span/span</value>
+      <webElementGuid>a5688560-c335-46e5-be8d-00b46fadfb93</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

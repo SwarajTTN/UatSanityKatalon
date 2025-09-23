@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_(0)_mdc-checkbox</name>
+   <tag></tag>
+   <elementGuidId>45277cc3-61b8-4255-803d-b04107fbb040</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//mat-checkbox[@id='mat-mdc-checkbox-80']/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.mdc-checkbox</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.mdc-checkbox >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>738df33d-cbcb-48a5-84b3-14790e2918e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdc-checkbox</value>
+      <webElementGuid>5021f564-2d5c-4bcb-bf93-39e3b900c4a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;mat-mdc-checkbox-80&quot;)/div[@class=&quot;mdc-form-field mat-internal-form-field&quot;]/div[@class=&quot;mdc-checkbox&quot;]</value>
+      <webElementGuid>42b32e3d-acee-497c-a712-061504a43ae6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//mat-checkbox[@id='mat-mdc-checkbox-80']/div/div</value>
+      <webElementGuid>4f53b35e-8f6c-4cf6-b037-46266b1f3f0b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(0)'])[3]/following::div[8]</value>
+      <webElementGuid>8bfe3543-aa4b-4d25-b343-de2236b2056c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Edited'])[1]/following::div[8]</value>
+      <webElementGuid>89d127c7-47bf-4b31-8ea7-46d133ad692f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Error Count'])[1]/preceding::div[7]</value>
+      <webElementGuid>ffcf76cf-4f24-4c2c-878c-1035e3c32062</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Load ID'])[1]/preceding::div[9]</value>
+      <webElementGuid>3d845c8e-c17b-4250-b740-0a6d55fe20c9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//mat-checkbox/div/div</value>
+      <webElementGuid>18cadf51-2d1b-4202-b0eb-02120de7e9b6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

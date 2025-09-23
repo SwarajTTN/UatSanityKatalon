@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Rule Setting Master upload</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eeca2ce2-e452-4532-9251-9c4baf1b69e3</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a8ac2a3c-f909-452f-b7ef-4decd7b940fb</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'/home/swaraj-kalwar/Documents/rule setting/Rule Setting.xlsx'</defaultValue>
+      <description></description>
+      <id>a8ac2a3c-f909-452f-b7ef-4decd7b940fb</id>
+      <masked>false</masked>
+      <name>Rule</name>
+   </variable>
+</TestCaseEntity>

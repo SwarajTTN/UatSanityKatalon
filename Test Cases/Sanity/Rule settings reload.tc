@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Rule settings reload</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>76c8b328-c371-46eb-a7d9-882334562798</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1a18c963-a1aa-4b2e-99ab-a0d5045fed78</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'/home/swaraj-kalwar/Documents/rule setting/Rule_Setting_Config (39).xlsx'</defaultValue>
+      <description></description>
+      <id>1a18c963-a1aa-4b2e-99ab-a0d5045fed78</id>
+      <masked>false</masked>
+      <name>Reload</name>
+   </variable>
+</TestCaseEntity>

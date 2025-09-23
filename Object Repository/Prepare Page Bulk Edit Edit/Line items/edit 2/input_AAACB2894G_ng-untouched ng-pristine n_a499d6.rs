@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_AAACB2894G_ng-untouched ng-pristine n_a499d6</name>
+   <tag></tag>
+   <elementGuidId>a42dbc6f-04b6-47f8-af31-eb2cdfa8494e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//input[@type='text'])[6]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>input.ng-untouched.ng-pristine.ng-valid.ng-star-inserted</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=textbox</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>d5b1509c-76d4-44f2-af62-82af1e383572</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>bf348506-58c2-41f8-9c86-8a8740a02290</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ng-untouched ng-pristine ng-valid ng-star-inserted</value>
+      <webElementGuid>31704f77-659a-4074-bd8a-526089cccaa7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/app-root[1]/main[@class=&quot;main-content menu-closed&quot;]/app-validate-data[@class=&quot;ng-star-inserted&quot;]/div[@class=&quot;col-md-12 padding10 ng-star-inserted&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col&quot;]/app-sh-data-table[@class=&quot;color-table&quot;]/div[@class=&quot;data-table-wrapper overflowVisible&quot;]/table[@class=&quot;mat-mdc-table mdc-data-table__table cdk-table mat-sort table sh-data-table editable ng-star-inserted isEditMode&quot;]/tbody[@class=&quot;mdc-data-table__content ng-star-inserted&quot;]/tr[@class=&quot;mat-mdc-row mdc-data-table__row cdk-row ng-star-inserted&quot;]/td[@class=&quot;mat-mdc-cell mdc-data-table__cell cdk-cell cell cdk-column-lineItem mat-column-lineItem left_alignment ng-star-inserted editable&quot;]/input[@class=&quot;ng-untouched ng-pristine ng-valid ng-star-inserted&quot;]</value>
+      <webElementGuid>cdbc7eb5-88ac-4159-83b1-55c5a77e5a73</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//input[@type='text'])[6]</value>
+      <webElementGuid>d2fb9a54-6787-4c5d-9bba-6e168ea4b4f6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[12]/input</value>
+      <webElementGuid>97a8592e-143d-443a-a10c-619de70a612a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text']</value>
+      <webElementGuid>7e52fb0a-5098-44b0-bd70-6552de11ad65</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

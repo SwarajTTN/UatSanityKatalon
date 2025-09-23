@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>app-icon-button_Passed  Total transactions _e5c04d</name>
+   <tag></tag>
+   <elementGuidId>bbdc7ae2-f9b2-4e34-a69d-a463e75ad69a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Passed = Total transactions - Failed transactions(0.00%)'])[1]/following::app-icon-button[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>app-icon-button.mat-mdc-tooltip-trigger.ng-star-inserted</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.search > app-icon-button >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>app-icon-button</value>
+      <webElementGuid>707f45dd-fe6c-4586-bb96-bba18c9c72f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>iconbutton</name>
+      <type>Main</type>
+      <value>ic_exclude_small</value>
+      <webElementGuid>d0731f9f-e599-4380-87d0-2b3cd24d8cfb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mat-mdc-tooltip-trigger ng-star-inserted</value>
+      <webElementGuid>9e5939d8-86a4-467b-8a23-0a2eb1d3430e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-describedby</name>
+      <type>Main</type>
+      <value>cdk-describedby-message-ng-1-2084</value>
+      <webElementGuid>e74469d6-829d-46bc-a5ec-ee7719af2489</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>cdk-describedby-host</name>
+      <type>Main</type>
+      <value>ng-1</value>
+      <webElementGuid>e5703639-a2f0-4f72-b92f-572886a617c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/app-root[1]/main[@class=&quot;main-content menu-closed&quot;]/app-validate-data[@class=&quot;ng-star-inserted&quot;]/div[@class=&quot;col-md-12 padding10 ng-star-inserted&quot;]/div[@class=&quot;dt-selection-list&quot;]/div[@class=&quot;heading_container&quot;]/div[@class=&quot;search icon_alignment push&quot;]/app-icon-button[@class=&quot;mat-mdc-tooltip-trigger ng-star-inserted&quot;]</value>
+      <webElementGuid>3b61d587-d656-418b-85c0-8174e4f8fce2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Passed = Total transactions - Failed transactions(0.00%)'])[1]/following::app-icon-button[3]</value>
+      <webElementGuid>89ea7fe9-e982-40e6-b1bb-21832e8f3da3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Failed = Unprocessed transactions + Exceptions transactions (100.00%)'])[1]/following::app-icon-button[3]</value>
+      <webElementGuid>17abcd76-3f55-453e-ba48-a5f2b767760e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Validation List'])[1]/preceding::app-icon-button[6]</value>
+      <webElementGuid>ebe5e281-b230-4112-8aee-d8c6a84d03c7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unprocessed'])[1]/preceding::app-icon-button[6]</value>
+      <webElementGuid>d01154a1-e263-4368-8fcd-78c8470db337</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/app-icon-button</value>
+      <webElementGuid>f09766cf-eae5-45d8-b84d-e14eeead5df1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

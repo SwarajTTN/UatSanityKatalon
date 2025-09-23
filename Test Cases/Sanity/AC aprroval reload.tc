@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AC aprroval reload</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>73bff97d-3178-458a-9173-7750534920c0</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>03a0d12d-a068-4c56-8474-66a99f59013a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ce01edc6-6bd6-402c-8a5a-346da15e4fd9</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'/home/swaraj-kalwar/Documents/ac approval/Audit_Committee_Approval (5)(1).xlsx'</defaultValue>
+      <description></description>
+      <id>03a0d12d-a068-4c56-8474-66a99f59013a</id>
+      <masked>false</masked>
+      <name>Reload</name>
+   </variable>
+</TestCaseEntity>

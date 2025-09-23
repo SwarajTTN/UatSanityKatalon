@@ -35,3 +35,17 @@ WebUI.click(findTestObject('Login and Related party master/Navigate Related Part
 
 WebUI.click(findTestObject('Login and Related party master/a_Report_menu ng-star-inserted'))
 
+WebUI.verifyTextPresent('Define', false)
+
+WebUI.verifyElementClickable(findTestObject('Login and Related party master/Navigate Related Party Transactions/Define Page/div_Navigate Related Party Transactions_title-text'))
+
+WebUI.verifyTextPresent('Upload', false)
+
+WebUI.verifyElementClickable(findTestObject('Login and Related party master/Upload button/div_Define_title-text'))
+
+WebUI.verifyTextPresent('Prepare', false)
+
+WebUI.verifyElementClickable(findTestObject('Prepare Page/Page_PwC/div_Upload_title-text'))
+
+WebUI.verifyTextPresent('Report', false)
+

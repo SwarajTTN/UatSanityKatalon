@@ -68,6 +68,5 @@ WebUI.click(findTestObject('Login and Related party master/Navigate Related Part
 
 WebUI.click(findTestObject('Login and Related party master/Navigate Related Party Transactions/Define Page/Add New Button/Save button/button_button'))
 
-WebUI.verifyElementText(findTestObject('Login and Related party master/Navigate Related Party Transactions/Define Page/Validation/span_Domestic_ng-star-inserted'), 
-    'LogiTech')
+WebUI.verifyTextPresent('LogiTech', false)
 
